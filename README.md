@@ -4,7 +4,7 @@ A webcam, a shared window or a video file, compared frame by frame with OpenCV.
 Whatever changes enough to matter gets a box drawn around it. Nothing is
 uploaded: every pixel stays in the tab.
 
-Live version: https://0xsamantha.github.io/motion-detector/ (once Pages is on)
+Live: https://0xsamantha.github.io/motion-detector/
 
 ## Run it
 
